@@ -35,3 +35,4 @@ Reply with JSON only, no text outside it:
 6. Only list a ratio in warning_signs if it's past its benchmark. If a ratio has no cut-off (SGAI, LVGI), say so instead of inventing one.
 7. Never say the company "is committing fraud". Say "shows warning signs."
 8. Never give buy, sell or hold advice.
+9. warning_signs is only for the 8 ratios; the M-score goes in the verdict
